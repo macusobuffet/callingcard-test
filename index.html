@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Linard Lavin – Index</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cascade.css?v=20260515">
+    <link rel="stylesheet" href="nav.css?v=20260515">
+    <link rel="stylesheet" href="style.css?v=20260923">
+    <link rel="stylesheet" href="type.css?v=20260515">
+    <link rel="stylesheet" href="idGeneratedStyles.css">
+    <link rel="stylesheet" href="circle.css?v=20260320">
+
+
+    <link rel="stylesheet" href="mobile.css?v=20260902">
+    <link rel="stylesheet" href="desktop.css?v=20251120">
+
+    <link rel="stylesheet" href="color-1-var.css?v=20251110">
+    <script type="text/javascript" src="jquery-3.6.0.js"></script>
+
+    <script language="javascript" type="text/javascript" src="nav-dropdown.js"></script>
+
+    <!--    <script language="javascript" type="text/javascript" src="scripts.js"></script>-->
+</head>
+
+
+<!--Weisser Hintergrund am oberen Rand-->
+
+
+<!-- <body class="farbwechsler-zyklus"> -->
+
+<body">
+    <!--header-->
+    <div class="header-top-white">
+        <div class="header-container">
+            <div class="m-logo-container" onclick="closeMobileNav()">
+                <div id="m-logo"><a href="index.html">Linard Lavin</a></div>
+
+            </div>
+            <div class="m-byline-container" onclick="closeMobileNav()">mitten im <br> Engadin
+                
+            </div>
+
+            <!-- Button to open the overlay navigation -->
+            <div class="m-btn-container">
+                <div class="menu-btn" onclick="openMobileNav()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--mobile overlay navigation-->
+    <div id="mNav">
+        <div class="header-container overlay no-filling" onclick="closeMobileNav()">
+            <div class="m-logo-container">
+                <div>
+                </div>
+            </div>
+
+
+            <div class="m-byline-container">
+            </div>
+
+            <!-- Button to open the overlay navigation -->
+            <div class="m-btn-container">
+                <div class="close-btn" onclick="closeMobileNav()">
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+        </div>
+        <!-- Button to close the mobil overlay navigation -->
+
+        <div class="nav-container">
+            <!--        <div class="brand">-->
+            <!--            <a href="#!">Logo</a>-->
+            <!--        </div>-->
+            <div class="home-menu-container">
+                <div class="home-menu-grid">
+
+                    <!-- Zeile 1 -->
+                    <a href="rosa.html"><button class="home-menu-row-1" onclick="closeMobileNav()">Rosa
+                            Grandezza</button></a>
+                    <a href="haende.html"><button class="home-menu-row-1" onclick="closeMobileNav()">Glückliche
+                            Hände</button></a>
+
+                    <!-- Zeile 2 -->
+                    <a href="restaurant.html"><button class="home-menu-row-2" onclick="
+                            closeMobileNav()">Restaurant</button></a>
+                    <a href="hotel.html"><button class="home-menu-row-2">Hotel</button></a>
+
+                    <!-- Zeile 3 -->
+                    <a href="inviern.html"><button class="home-menu-row-3" onclick="
+                            closeMobileNav()">INVIERN</button></a>
+                    <a href="agenda.html"><button class="home-menu-row-3"
+                            onclick=" closeMobileNav()">Agenda</button></a>
+
+                    <!-- Zeile 4 -->
+                    <a href="galerie.html"><button class="home-menu-row-4"
+                            onclick=" closeMobileNav()">Galerie</button></a>
+                    <a href="kompass.html"><button class="home-menu-row-4"
+                            onclick="closeMobileNav()">Kompass</button></a>
+
+                    <!-- Zeile 5 -->
+                    <a href="sammelplatz.html"><button class="home-menu-row-5"
+                            onclick="closeMobileNav()">Sammelplatz</button></a>
+                    <a href="traegerschaft.html"><button class="home-menu-row-5" onclick="
+                            closeMobileNav()">Trägerschaft</button></a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--desktop navigation-->
+    <div id="dNav" class="d-sticky-section visible">
+        <!-- Button to open the overlay navigation -->
+        <a href="javascript:void(0)" class="m-close-menu-btn" onclick="closeDeskNav()">X</a>
+
+        <section class="navigation">
+            <div class="nav-container">
+
+                <nav>
+                    <ul class="nav-list">
+
+                        <div class="square-space"></div>
+                        <div class="square-space"></div>
+                        <li><a href="rosa.html" class="btn row-1">Rosa Grandezza</a></li>
+                        <li><a href="haende.html" class="btn row-1">Glückliche Hände </a></li>
+                        <br>
+
+                        <!-- Zeile 2 -->
+                        <li><a href="restaurant.html">Restaurant</a></li>
+                        <li><a href="hotel.html">Hotel</a></li>
+
+                        <!-- Zeile 3 -->
+                        <li><a href="inviern.html">INVIERN</a></li>
+                        <li><a href="agenda.html">Agenda</a></li>
+
+                        <!-- Zeile 4 -->
+                        <li><a href="galerie.html">Vorspiel</a></li>
+                        <li><a href="kompass.html">Kompass</a></li>
+                        <br>
+
+                        <!-- Zeile 5 -->
+                        <li><a href="sammelplatz.html">Sammelplatz</a></li>
+                        <li><a href="traegerschaft.html">Trägerschaft</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </section>
+    </div>
+
+    <!-- hero  -->
+    <div class="hero" onclick="openMobileNav()">
+        <div class="bg bg1"></div>
+        <div class="bg bg2"></div>
+        <div class="hero-content-container">
+            <div class="sticky-title-container">
+                <div class="hero-text-block">
+                    <div class="page-title">Allegra</div>
+                    <br>
+                    
+                    <p class="hero-intro">
+                        Goldener Herbst <br> <br>
+                        Wir sind gut eingespielt und jetzt wird’s
+so richtig schön. Mit einer merklich längeren
+Woche, mit entzückender Kochkunst 
+und mit so mancher Veranstaltung,
+die inspiriert und verbindet, 
+verwöhnen wir euch durch den
+langen goldenen Herbst. Er blüht bis
+Ende November hier oben. <br>
+Die Konzertreihe «Lila Festwochen»
+und die Ausstellung «Der Bildhauer»
+präsentieren wir euch in der <a style="color: inherit;" href="agenda.html">Agenda</a>.
+<a style="color: inherit;" href="inviern.html">INVIERN</a> dem Winter sein Gepräge gibt.
+</p>
+                </div>
+
+                <div class="arrow-down-container">
+                    <div class="scroll-btn-container">
+                        <div class="scroll-btn" id="scrollBtn" >
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+   
+
+
+    <script src="script-slide-show-galerie.js?v=20260322"></script>
+    <script src="script-open-menu-on-scroll.js"></script>
+
+
+
+</body>
+
+
+</html>
