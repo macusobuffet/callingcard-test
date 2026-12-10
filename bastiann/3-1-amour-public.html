@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <title>bastiann Amour Public</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cascade.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="type.css">
+    <link rel="stylesheet" href="mobile.css">
+    <link rel="stylesheet" href="desktop.css">
+
+    <link rel="stylesheet" href="color-1-var.css">
+    <script type="text/javascript" src="jquery-3.6.0.js"></script>
+
+    <script language="javascript" type="text/javascript" src="nav-dropdown.js"></script>
+
+    <script language="javascript" type="text/javascript" src="scripts.js"></script>
+</head>
+
+
+<!--Weisser Hintergrund am oberen Rand-->
+<div class="d-top-background"></div>
+
+
+<body>
+
+
+<!--mobile header-->
+<div class="m-header-container">
+    <div class="m-logo-container">
+        <div id="m-logo">BASTIANN printed</div>
+    </div>
+    <!-- Button to open the overlay navigation -->
+    <a href="javascript:void(0)" class="m-open-menu-btn btn-container"
+       onclick="openMobileNav()">
+        <div class="menu-icon-verti">
+            <div class="menu-stroke"></div>
+            <div class="menu-stroke"></div>
+            <div class="menu-stroke"></div>
+        </div>
+    </a>
+</div>
+
+<!--mobile overlay navigation-->
+<div id="mNav" class="m-sticky-section">
+    <!-- Button to close the mobil overlay navigation -->
+    <div class="top-right-fixed-btn" onclick="closeMobileNav()">
+        <div class="btn-container m-close-menu-btn">
+            <div class="close-icon">
+                <div class="close-stroke-up"></div>
+                <div class="close-stroke-down"></div>
+            </div>
+        </div>
+    </div>
+    <section class="navigation">
+        <div class="nav-container">
+            <!--        <div class="brand">-->
+            <!--            <a href="#!">Logo</a>-->
+            <!--        </div>-->
+            <nav>
+
+            </nav>
+        </div>
+    </section>
+</div>
+
+<!--desktop navigation-->
+<div id="dNav" class="d-sticky-section">
+    <!-- Button to open the overlay navigation -->
+    <a href="javascript:void(0)" class="m-close-menu-btn"
+       onclick="closeDeskNav()">X</a>
+
+    <section class="navigation">
+        <div class="nav-container">
+            <!--        <div class="brand">-->
+            <!--            <a href="#!">Logo</a>-->
+            <!--        </div>-->
+            <nav>
+
+            </nav>
+        </div>
+    </section>
+</div>
+
+
+
+<div class="main-container">
+
+    <!--    Article 1
+    Amour Public-->
+
+    <div class="article">
+        <div id="chapter-1" class="chapter-start"></div>
+
+
+        <div class="one-col-container">
+
+
+            <div class="artist-name">
+                <div class="">Amour Public</div>
+            </div>
+
+            <div class="spezification">Hans Schmid <br>
+                edition bastiann 2019
+            </div>
+            <div class="square-space"></div>
+
+            <div class="">
+                <p class="lead">
+                    Im 52 Seiten starken Heft begegnen wir drei eindrücklichen Geschichten von Unternehmen, die sich dem
+                    Gemeinsinn des Dorfes widmen. Was in Demut dient, darf mit der Lust tanzen. Was der Vernunft nicht
+                    gehorcht, darf in Schönheit sich verlieren. Was Leidenschaft ist, wird Nutzen stiften.
+
+
+                </p>
+
+                <p class="reading-text text-left-60">
+                    Marietta Andri und Urs Könz — <br>
+                    Crusch Alba Lavin – 1980 bis 2007 <br>
+                    <em>Unser drittes Kind.</em> <br>
+                    <br>
+                    Silvia Nolfi und Tina Janett – <br>
+                    Dorfladen Lavin – 1986 bis 2003 <br>
+                    <em>Ein Pack Nägel.</em><br>
+                    <br>
+                    Yvonne von Arx und Gisep Carpanetti – <br>
+                    Poststelle Lavin – 1979 bis 2007 <br>
+                    <em>Santa Barbara. </em><br>
+                </p>
+
+                <img class="block-pic img-center" src="bilder/publikationen/amour-public_publi.png"
+                     alt=""><br>
+
+                <p class="reading-text grey-color-text">
+                    28 Franken — zu beziehen im Gasthaus Linard am Dorfplatz von Lavin oder in Ramons Kaffee-Laden an
+                    der Langstrasse 200 in Zürich
+                    per Post zugestellt auf Bestellung bei — <a class="grey-color-text"
+                                                                href="mailto:hans.schmid@bastiann.ch?subject=Bestellung%20Amour%20Public"
+                                                                target="_top">hans.schmid@bastiann.ch
+                </a> — 8&nbsp;Franken Versandkosten
+
+
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+    <!--    Blättern-->
+
+    <div class="arrow-container">
+        <button  class="arrow-item" onclick="navigate('previous')">&larr;</button>
+        <button class="arrow-item" onclick="navigate('next')">&rarr;</button>
+    </div>
+
+
+
+</div>
+
+<script src="menu-a.js"></script>
+
+
+</body>
+
+<footer>
+    <div class="block-36"><a href="1-01-meinerseits-kontakt.html">Kontakt</a></div>
+    <div class="block-36"><a href="1-03-impressum.html">Impressum</a></div>
+</footer>
+
+
+
+</html>
